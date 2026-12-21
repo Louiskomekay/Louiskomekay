@@ -2,7 +2,7 @@
   <img src="./banner.png" alt="Kome Banner" width="100%" />
 </p>
 
-<h1 align="center">Hey, I'm Oghenekome 👋🏽</h1>
+<h1 align="center">Hey, I'm Kome 👋🏽</h1>
 
 <p align="center">
   <strong>DevOps, Cloud & FDE Engineer</strong> · Building scalable cloud infrastructure, CI/CD pipelines, production-ready applications and building with AI
