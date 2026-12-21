@@ -9,8 +9,8 @@
 </p>
 
 <p align="center">
-  I'm a Cloud, Devops & FDE engineer focused on cloud infrastructure, automation, observability, and building with AI.  
-  I enjoy building reliable platforms, documenting my learning publicly.
+  I'm a Cloud & Devops engineer focused on cloud infrastructure, automation, observability, and building with AI.  
+  I enjoy building reliable platforms, documenting my learning.
 </p>
 
 ---
@@ -42,7 +42,7 @@
 | Project                                                                                    | Description                                                                                                     |
 | ------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------- |
 | **[Nest Ecommerce EC2 Deployment](https://github.com/Louiskomekay/Nest-Ecommerce-EC2-Deployment)**        | LAMP stack application deployed using Terraform, EC2, ALB, ACM, Route53, RDS, AWS Secret, S3 and more.                    |
-| **[GlobeBounds](https://github.com/tahmidachoudhury/globebounds)**                         | Geospatial visualisation platform deployed to AWS S3 + CloudFront via GitHub Actions CI/CD                      |
+| **[Nest Ecommerce ECS&TerraformModules Deployment](https://github.com/Louiskomekay/Nest-ECS-Project)**                         | LAMP stack application deployed using Terraform Modules, ECS, ALB, ACM, Route53, RDS, AWS Secret, S3 and more.                      |
 | **[Exam Builder](https://github.com/tahmidachoudhury/exambuilder)**                        | GCSE Maths Exam Builder with LaTeX PDF generation, observability stack, and automated deployment workflows      |
 </div>
 
